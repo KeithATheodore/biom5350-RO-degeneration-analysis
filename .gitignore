@@ -1,0 +1,3 @@
+*.term
+.ipynb_checkpoints/
+~$*.docx

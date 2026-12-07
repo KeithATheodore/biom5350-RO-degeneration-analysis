@@ -1,0 +1,11 @@
+GO:0065007	biological regulation	690
+GO:0008152	metabolic process	599
+GO:0050896	response to stimulus	481
+GO:0032501	multicellular organismal process	460
+GO:0016043	cellular component organization	438
+GO:0032502	developmental process	415
+GO:0051179	localization	369
+GO:0007154	cell communication	362
+GO:0008283	cell population proliferation	85
+GO:0000003	reproduction	74
+GO:0040007	growth	52
