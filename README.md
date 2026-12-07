@@ -105,7 +105,17 @@ All packages and software version are documented in each notebook using sessionI
 
 6. Statistical and analytical criteria
 
-<img src="/blobs/paste-vsg8x67i0p8.png?uuid=273741fa-f8e2-47e1-8426-d8c96623cb38"   width="604.724px"  height="187.724px"  style="object-fit:cover"/>
+| Parameter | Criteria |
+|---|---|
+| RPGRIP1 low-count filtering | ≥10 reads in ≥3 samples |
+| HBEGF low-count filtering | ≥10 reads in ≥6 samples |
+| DESeq2 design | `~ condition` |
+| Multiple testing correction | Benjamini–Hochberg |
+| Significance threshold | Adjusted p-value < 0.05 |
+| Ambiguous gene annotations | Excluded from comparison |
+| Shared significant genes | Significant in both studies |
+| Enrichment method | Over-representation analysis |
+| Enrichment background | Uniquely matched genes with valid adjusted p-values in both studies |
 
 ---
 
